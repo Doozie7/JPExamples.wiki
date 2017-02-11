@@ -1,11 +1,17 @@
-Welcome to the JPExamples wiki!
+# Welcome to my samples
 
-The following libraries have been used in these samples
+The following libraries have been used 
 
-* NServiceBus
-* MailKit 
-* TopShelf
-* NUnit
+## General purpose frameworks
+
+* [NServiceBus](https://particular.net/) 
+* [MailKit](https://github.com/jstedfast/MailKit) 
+* [TopShelf](http://topshelf-project.com/)
+
+## Testing frameworks used are
+
+* [NUnit](https://www.nunit.org/)
+* [FakeItEasy](https://github.com/FakeItEasy/FakeItEasy)
 
 
 
