@@ -12,6 +12,8 @@ The following libraries have been used
 
 * [NUnit](https://www.nunit.org/)
 * [FakeItEasy](https://github.com/FakeItEasy/FakeItEasy)
+* [AutoFixture](https://github.com/AutoFixture/AutoFixture/wiki/Cheat-Sheet)
+
 
 
 
