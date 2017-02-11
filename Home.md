@@ -1,5 +1,3 @@
-# Welcome to my samples
-
 The following libraries have been used 
 
 ## General purpose frameworks
